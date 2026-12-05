@@ -31,23 +31,23 @@
     "lofi:stitch": "bash scripts/pipeline/stitch_and_prep.sh"
   },
   "dependencies": {
-    "@tabler/icons-svelte": "^3.52.0",
-    "@tauri-apps/api": "^2.9.0",
-    "@tauri-apps/plugin-http": "~2.9.0",
+    "@tabler/icons-svelte": "^3.55.0",
+    "@tauri-apps/api": "^2.13.0",
+    "@tauri-apps/plugin-http": "~2.10.0",
     "@tauri-apps/plugin-shell": "~2.6.0",
     "html2canvas": "^1.4.1",
     "tone": "^15.1.22"
   },
   "devDependencies": {
     "@sveltejs/vite-plugin-svelte": "^2.0.0",
-    "@tauri-apps/cli": "^2.9.1",
+    "@tauri-apps/cli": "^2.13.0",
     "@tsconfig/svelte": "^5.0.9",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "obs-websocket-js": "^5.0.8",
     "svelte": "^3.54.0",
     "svelte-check": "^3.0.0",
     "svelte-preprocess": "^5.0.0",
-    "tslib": "^2.8.1",
+    "tslib": "^2.9.1",
     "typescript": "^5.9.3",
     "vite": "^4.2.1"
   }
